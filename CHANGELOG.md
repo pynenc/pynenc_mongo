@@ -16,3 +16,8 @@
 ### Changed
 
 - Requires Pynenc 0.4.0 and Python 3.12 or newer.
+
+### Fixed
+
+- A pending invocation is recovered as soon as it reaches `max_pending_seconds`,
+  as in the other backends, and not one millisecond later.

@@ -867,7 +867,7 @@ class MongoOrchestrator(BaseOrchestrator):
         docs = self.cols.orchestrator_invocations.find(
             {
                 "status": InvocationStatus.PENDING.value,
-                "status_timestamp": {"$lt": cutoff_time},
+                "status_timestamp": {"$lte": cutoff_time},
             }
         )
 
