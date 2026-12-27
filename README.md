@@ -12,21 +12,21 @@
     <a href="https://pypi.org/project/pynenc-mongo" target="_blank">
         <img src="https://img.shields.io/pypi/pyversions/pynenc-mongo.svg?color=%2334D058" alt="Supported Python versions">
     </a>
-    <a href="https://github.com/pynenc/pynenc-mongodb/commits/main">
+    <a href="https://github.com/pynenc/pynenc_mongo/commits/main">
         <img src="https://img.shields.io/github/last-commit/pynenc/pynenc-mongodb" alt="GitHub last commit">
     </a>
-    <a href="https://github.com/pynenc/pynenc-mongodb/blob/main/LICENSE">
+    <a href="https://github.com/pynenc/pynenc_mongo/blob/main/LICENSE">
         <img src="https://img.shields.io/github/license/pynenc/pynenc-mongodb" alt="GitHub license">
     </a>
 </p>
 
 ---
 
-**Documentation**: <a href="https://pynenc-mongodb.readthedocs.io" target="_blank">https://pynenc-mongodb.readthedocs.io</a>
+**Documentation**: <a href="https://pynenc-mongo.readthedocs.io" target="_blank">https://pynenc-mongo.readthedocs.io</a>
 
 **Pynenc Documentation**: <a href="https://docs.pynenc.org" target="_blank">https://docs.pynenc.org</a>
 
-**Source Code**: <a href="https://github.com/pynenc/pynenc-mongodb" target="_blank">https://github.com/pynenc/pynenc-mongodb</a>
+**Source Code**: <a href="https://github.com/pynenc/pynenc_mongo" target="_blank">https://github.com/pynenc/pynenc_mongo</a>
 
 ---
 
@@ -161,8 +161,8 @@ PYNENC__MONGO__MONGO_DB="pynenc"
 
 ## Related Plugins
 
-- **[pynenc-redis](https://github.com/pynenc/pynenc-redis)**: Full-stack Redis backend
-- **[pynenc-rabbitmq](https://github.com/pynenc/pynenc-rabbitmq)**: RabbitMQ broker (pairs with MongoDB for state/orchestrator/triggers)
+- **[pynenc-redis](https://github.com/pynenc/pynenc_redis)**: Full-stack Redis backend
+- **[pynenc-rabbitmq](https://github.com/pynenc/pynenc_rabbitmq)**: RabbitMQ broker (pairs with MongoDB for state/orchestrator/triggers)
 
 ## License
 
