@@ -18,7 +18,7 @@ To contribute to pynenc-mongodb once it's open for contributions, follow these s
 2. **Clone the Fork**: Clone your fork to your local machine.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/pynenc-mongodb.git
+git clone https://github.com/YOUR_USERNAME/pynenc_mongo.git
 cd pynenc-mongodb
 ```
 
