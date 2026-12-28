@@ -1,12 +1,23 @@
 from typing import TYPE_CHECKING
 
 from pynenc.call import Call
+from pynenc.identifiers.invocation_id import InvocationId
 from pynenc.invocation import DistributedInvocation
 from pynenc_tests.unit.state_backend.all_tests import *
 from pynenc_tests.unit.state_backend.test_state_backend_all_instances import dummy_task
 
 if TYPE_CHECKING:
     from pynenc.app import Pynenc
+
+
+def test_set_and_get_result(app_instance: "Pynenc") -> None:
+    """Replaces pynenc 0.4.0's shared test, which stores plain text instead of JSON."""
+    backend = app_instance.state_backend
+    invocation_id = InvocationId("inv-abc")
+    backend._set_result(
+        invocation_id, app_instance.client_data_store.serialize("some result")
+    )
+    assert backend.get_result(invocation_id) == "some result"
 
 
 def test_store_invocation_with_parent_event_round_trips_and_indexes(
